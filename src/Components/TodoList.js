@@ -11,7 +11,7 @@ function TodoList({ tasks, onToggle, onDelete }) {
             margin: "10px 0",
           }}
         >
-          <span onClick={() => ontoggle(task.id)} style={{ cursor: "pointer" }}>
+          <span onClick={() => onToggle(task.id)} style={{ cursor: "pointer" }}>
             {task.text}
           </span>
           <button
